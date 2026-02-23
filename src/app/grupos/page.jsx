@@ -1,5 +1,6 @@
-import ListaGrupos from '@/components/grupos/lista'
-import { obtenerGrupos } from '@/lib/data'
+import ListaGrupos from '../../components/grupos/lista'
+import { obtenerGrupos } from '../../lib/data'
+
 import Link from 'next/link'
 import { Suspense } from 'react'
 

@@ -1,12 +1,13 @@
 'use client'
 import Link from 'next/link'
 import { use } from 'react'
-import useEstudiantes from '@/hooks/useEstudiantes'
-import Modal from '@/components/modal'
-import Form from '@/components/estudiantes/form'
-import Filtro from '@/components/estudiantes/filtro'
-import { eliminarEstudiante, insertarEstudiante, modificarEstudiante } from '@/lib/actions'
-import { IconoInsertar, IconoModificar, IconoEliminar } from '@/components/icons'
+import useEstudiantes from '../../hooks/useEstudiantes'
+import Modal from '../modal'
+import Form from './form'
+import Filtro from './filtro'
+import { eliminarEstudiante, insertarEstudiante, modificarEstudiante } from '../../lib/actions'
+import { IconoInsertar, IconoModificar, IconoEliminar } from '../icons'
+
 
 
 

@@ -1,5 +1,6 @@
-import ListaEstudiantes from '@/components/estudiantes/lista'
-import { obtenerAsignaturasIdNombre, obtenerEstudiantes, obtenerGruposIdNombre } from '@/lib/data'
+import ListaEstudiantes from '../../components/estudiantes/lista'
+import { obtenerAsignaturasIdNombre, obtenerEstudiantes, obtenerGruposIdNombre } from '../../lib/data'
+
 import { Suspense } from 'react'
 import Link from 'next/link'
 

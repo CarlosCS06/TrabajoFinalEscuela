@@ -1,5 +1,6 @@
-import BackButton from '@/components/back-button'
-import { obtenerGrupo } from '@/lib/data'
+import BackButton from '../../../components/back-button'
+import { obtenerGrupo } from '../../../lib/data'
+
 import { Suspense, use } from 'react'
 
 

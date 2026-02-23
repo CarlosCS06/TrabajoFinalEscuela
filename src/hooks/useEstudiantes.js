@@ -1,4 +1,5 @@
-import sortBy from '@/utils/sort';
+import sortBy from '../utils/sort';
+
 import { useState } from 'react';
 
 

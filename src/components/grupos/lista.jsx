@@ -1,12 +1,13 @@
 'use client'
 import Link from 'next/link'
 import { use } from 'react'
-import Modal from '@/components/modal'
-import Filtro from '@/components/grupos/filtro'
-import Form from '@/components/grupos/form'
-import { eliminarGrupo, insertarGrupo, modificarGrupo } from '@/lib/actions'
-import { IconoInsertar, IconoModificar, IconoEliminar } from '@/components/icons'
-import useGrupos from '@/hooks/useGrupos'
+import Modal from '../modal'
+import Filtro from './filtro'
+import Form from './form'
+import { eliminarGrupo, insertarGrupo, modificarGrupo } from '../../lib/actions'
+import { IconoInsertar, IconoModificar, IconoEliminar } from '../icons'
+import useGrupos from '../../hooks/useGrupos'
+
 
 
 

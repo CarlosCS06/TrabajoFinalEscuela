@@ -1,12 +1,13 @@
 'use client'
 import { use } from 'react'
-import { eliminarAsignatura, insertarAsignatura, modificarAsignatura } from '@/lib/actions'
-import { IconoInsertar, IconoModificar, IconoEliminar } from '@/components/icons'
+import { eliminarAsignatura, insertarAsignatura, modificarAsignatura } from '../../lib/actions'
+import { IconoInsertar, IconoModificar, IconoEliminar } from '../icons'
 import Link from 'next/link'
-import Filtro from '@/components/asignaturas/filtro'
-import Modal from '@/components/modal'
-import Form from '@/components/asignaturas/form'
-import useAsignaturas from '@/hooks/useAsignaturas'
+import Filtro from './filtro'
+import Modal from '../modal'
+import Form from './form'
+import useAsignaturas from '../../hooks/useAsignaturas'
+
 
 
 
